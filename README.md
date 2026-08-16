@@ -1,2 +1,3 @@
 # devansh-jscode
-a code of javascript learning purpose 
+there is learning github 
+Author - Devansh shah 
